@@ -1,0 +1,28 @@
+# Binaries
+gocun
+gocun.exe
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test data
+data/
+metadata.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
